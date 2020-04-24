@@ -13,3 +13,10 @@
 3. Changed how the paddle is moved, implemented Magnus' code for this (also used some of his code for the other parts of Paddle, especially the boudning box stuff which I implemented today).
 4. Cleaned up the code a bit, removed **a lot** of unnecessary comments and listeners.
 5. Started working on making the ball a separate object to be able to implement collision detection between it and the paddle.
+
+### 24/04/2020
+
+1. Cleaned up the constructor by refractoring parts of it into methods.
+2. Implemented code for collision detection and for moving the ball. Tried to make the ball be affected by gravity but that resulted in an "index out of bounds exception" when the ball got to the bottom of the screen.
+3. Realised that the ball needed to bounce more when it collides with the paddle so I increased the y-velocity it gets on collision.
+4. Centered the ball and the paddle vertically on the screen.
