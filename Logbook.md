@@ -20,3 +20,11 @@
 2. Implemented code for collision detection and for moving the ball. Tried to make the ball be affected by gravity but that resulted in an "index out of bounds exception" when the ball got to the bottom of the screen.
 3. Realised that the ball needed to bounce more when it collides with the paddle so I increased the y-velocity it gets on collision.
 4. Centered the ball and the paddle vertically on the screen.
+
+## Week 19
+
+### 07/05/2020
+
+1. Started working on fixing the issue of the ball falling out of the screen and causing an index out of bounds exception. Realised that this occured because the ball moves in between collision-checks which meant that it could not be colliding with the rectangle at one check, then move so that the bottom part of the ball is outside of the screen and thus inside the rectangle. This would of course trigger a collision but when the ball was then drawn the function would try to change pixels outside of the window. My solution for this is to not use the Rectangle collision system but to instead check if the balls current position plus it's velocity  would result in a collision. If so, the ball's y-value is set such that the bottom part of the ball touches the rectangle, after which the ball bounces upward. This ensures that the ball never falls below the screen.
+2. Started working on detecting a collision in the horisontal plain so that the ball only bounces if the ~rectangle~paddle is below it. This will be done by comparing their respective x-values in different ways.
+3. Had my electricity cut off so couldn't do all the work I wanted to do.
