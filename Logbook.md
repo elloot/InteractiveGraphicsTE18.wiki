@@ -1,12 +1,12 @@
 ## Week 14
 
-### 03/04/2020
+### 2020/04/03
 
 1.
 
 ## Week 17
 
-### 23/04/2020
+### 2020/04/23
 
 1. Realised I had forgotten to log stuff in my logbook until this point, don't know why that happened but it is what it is. Previously I worked on adding gravity to the ball, making the paddle and making the paddle moveable.
 2. Basically redid everything I did last time, created a class for the paddle and it is now updated and drawn outside of the Graphics class. It is also "coloured" inside its own class now, i.e. there's an array in Paddle with the color of each pixel in the paddle instead of that being in the Sprite class.
@@ -14,7 +14,7 @@
 4. Cleaned up the code a bit, removed **a lot** of unnecessary comments and listeners.
 5. Started working on making the ball a separate object to be able to implement collision detection between it and the paddle.
 
-### 24/04/2020
+### 2020/04/24
 
 1. Cleaned up the constructor by refractoring parts of it into methods.
 2. Implemented code for collision detection and for moving the ball. Tried to make the ball be affected by gravity but that resulted in an "index out of bounds exception" when the ball got to the bottom of the screen.
@@ -23,13 +23,13 @@
 
 ## Week 19
 
-### 07/05/2020
+### 2020/05/07
 
 1. Started working on fixing the issue of the ball falling out of the screen and causing an index out of bounds exception. Realised that this occured because the ball moves in between collision-checks which meant that it could not be colliding with the rectangle at one check, then move so that the bottom part of the ball is outside of the screen and thus inside the rectangle. This would of course trigger a collision but when the ball was then drawn the function would try to change pixels outside of the window. My solution for this is to not use the Rectangle collision system but to instead check if the balls current position plus it's velocity  would result in a collision. If so, the ball's y-value is set such that the bottom part of the ball touches the rectangle, after which the ball bounces upward. This ensures that the ball never falls below the screen.
 2. Started working on detecting a collision in the horisontal plain so that the ball only bounces if the ~rectangle~paddle is below it. This will be done by comparing their respective x-values in different ways.
 3. Had my electricity cut off so couldn't do all the work I wanted to do.
 
-### 07/05/2020
+### 2020/05/08
 
 1. Updated the collision detection system. It now first checks if the ball will reach the ~rectangle~paddle vertically when it is moved and then checks if the ball will collide with the paddle horisontally. If both conditions are met the ball bounces upward, otherwise the ball continues moving as usual or the game is stopped depending on if the ball is about to collide vertically with the paddle or not.
 2. Added a way to stop the game from within the Ball-object. If the ball will collide vertically with the paddle but misses it horisontally a variable in the ball is set to true which the Graphics object checks each update. If the variable is true, Graphics stops the current thread from running.
