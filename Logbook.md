@@ -35,3 +35,12 @@
 2. Added a way to stop the game from within the Ball-object. If the ball will collide vertically with the paddle but misses it horisontally a variable in the ball is set to true which the Graphics object checks each update. If the variable is true, Graphics stops the current thread from running.
 3. Cleaned up the code a bit by removing redundant parts and making certain variables final.
 4. Solved the bug with the ball morphing into itself when falling AND a previous bug where the ball flickered when it wasn't moving by stopping the draw function from drawing pixels with a transparent value. This also made me learn about bitwise shifting which is a really niche but incredibly useful way to compare certain parts of numbers. Also accidentally learned that there are more compound assignment operators than I thought, such as `%=` and `/=`, these will come in handy for me in the future.
+
+## Week 20
+
+### 2020/05/14
+
+1. Added a check to determine how to change the ball's x-velocity depending on where it collided with the paddle.
+2. Refactored what I did because it was really messy.
+3. Made the paddle move a lot faster than before.
+4. Implement a change to how the ball collides with the wall, it now checks if it will go outside of the screen's with the next time it moves. If it will, it bounces off the wall with a smaller x-velocity than it hit the wall with.
