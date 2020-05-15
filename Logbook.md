@@ -44,3 +44,8 @@
 2. Refactored what I did because it was really messy.
 3. Made the paddle move a lot faster than before.
 4. Implement a change to how the ball collides with the wall, it now checks if it will go outside of the screen's with the next time it moves. If it will, it bounces off the wall with a smaller x-velocity than it hit the wall with.
+
+### 2020/05/15
+
+1. Implemented a new way to make a circular sprite using the unit circle's equation.
+2. Started working on a new collision detection system.
