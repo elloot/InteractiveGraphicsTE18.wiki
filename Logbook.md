@@ -58,3 +58,5 @@
 2. Changed the title of the window to "Bounce-a-ball".
 3. Commented the code better.
 4. Started using a proper colour scheme.
+5. Packaged the program as a `.jar` file.
+6. Reformatted the code.
