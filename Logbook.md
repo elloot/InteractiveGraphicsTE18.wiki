@@ -49,3 +49,12 @@
 
 1. Implemented a new way to make a circular sprite using the unit circle's equation.
 2. Started working on a new collision detection system.
+
+## Week 20
+
+### 2020/05/21
+
+1. Clean up the code by removing redundant commented code and unused variables. Also converted some variables to type `final` and made some variables local.
+2. Changed the title of the window to "Bounce-a-ball".
+3. Commented the code better.
+4. Started using a proper colour scheme.
