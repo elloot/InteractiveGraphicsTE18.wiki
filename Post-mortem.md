@@ -9,8 +9,8 @@ Syftet med det här arbetet var att skapa ett grafik-baserat spel i Java. Målet
 
     För att faktiskt rita ut spelet skapar programmet en bild av typen `BufferedImage`. Från denna hämtar programmet sedan en array med värden för varje pixel i bilden. Allt detta läggs sedan till i en `JFrame` som visar bilden för användaren med hjälp av en `BufferStrategy` och en instans av `java.awt.Graphics`. För att rita ut det användaren ska se sätter programmet olika värden för de olika pixlarna i bilden. Klassen `Graphics` rensar först skärmen genom att sätta alla pixlars värde till en färg och sedan får instanser av `Ball` och `Paddle` rita ut sig själva genom att ändra färgvärden i bilden på samma position som de befinner sig på.
 
-* Berätta om ditt planeringsarbete.
-* Redovisa din planering och dess delar.
+    Kollisionsdetektion gjordes genom att kolla vilka x- och y-koordinater bollen skulle få om den förflyttades med sina nuvarande hastigheter och sedan jämföra dessa koordinater med paddelns koordinater. Skulle bollen få en y-koordinat som är större än eller lika med paddelns kan bollen kollidera med paddeln. För att se om bollen faktiskt kommer kollidera med paddeln kollade jag om bollen befann sig innanför paddelns bredd i koordinatsystemet, gjorde den det kolliderade bollen med paddeln och annars var spelet över. Om bollen kolliderade med paddeln beräknades bollens hastighet i x-led beroende på var den träffade paddeln så att bollen skulle studsa olika beroende på hur paddeln var positionerad.
+* Planering
 ## Positiva erfarenheter
 Här beskriver du vad som har gått bra i ditt projekt och analyserar varför.
 ## Negativa erfarenheter
