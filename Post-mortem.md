@@ -1,6 +1,4 @@
-# Rapport, post-mortem
-
-## Bounce-a-Ball
+# Bounce-a-Ball
 ## Inledning
 Syftet med det här arbetet var att skapa ett grafik-baserat spel i Java. Målet för mig var att lära mig hur man kan använda grafik i Java för att visa det man vill på skärmen samt att skapa ett spel med naturtrogen fysik och kollisioner. Inspirationen till spelet jag valde att skapa kom från spelet _Breakout_ där spelaren studsar en boll på en paddel för att slå sönder block i luften. Jag valde att göra detta lite annorlunda och skapade istället ett spel där spelaren studsar en boll på en paddel men målet är endast att behålla bollen i rörelse och inte låta den missa paddeln. För att göra detta läste jag igenom koden jag fått som mall av min handledare för att förstå den och när jag gjort detta lade jag upp en planering för de olika delarna som skulle krävas i mitt spel. Sedan jobbade jag utifrån denna planering genom att skriva och ändra kod för att verkställa mitt projekt.
 ## Bakgrund
